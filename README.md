@@ -1,4 +1,4 @@
-#☕ Curso Básico de Java: Lógica de Programação
+# ☕ Curso Básico de Java: Lógica de Programação
 
 Bem-vindo ao repositório oficial do curso de Lógica de Programação com Java! Este curso foi estruturado em 6 módulos progressivos para guiar iniciantes desde a configuração do ambiente até a construção de sistemas modulares no console.
 
